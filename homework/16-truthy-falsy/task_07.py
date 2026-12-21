@@ -34,4 +34,12 @@
 # Вывод:
 #   Все ответы пустые
 
-# Решение
+# Решениеn = int(input())
+
+for number in range(1, n + 1):
+    answer = input()
+    if answer:
+        print(f"Первый ответ: №{number}, {answer}")
+        break
+else:
+    print("Все ответы пустые")
