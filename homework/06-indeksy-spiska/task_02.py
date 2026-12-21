@@ -32,11 +32,9 @@
 #   3: 5
 
 # Решение
-scores = []
+readings = []
 for _ in range(4):
-    scores.append(int(input()))
+    readings.append(int(input()))
 
-for i in range(len(scores)):
-    scores[i] += 5
-
-print(scores)
+for i in range(len(readings)):
+    print(f"{i}: {readings[i]}")
