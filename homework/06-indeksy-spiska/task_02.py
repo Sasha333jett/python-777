@@ -32,3 +32,11 @@
 #   3: 5
 
 # Решение
+scores = []
+for _ in range(4):
+    scores.append(int(input()))
+
+for i in range(len(scores)):
+    scores[i] += 5
+
+print(scores)
