@@ -1,4 +1,4 @@
-# python-start
+# python-777
 
 <!-- Замените «Имя Фамилия» и группу на свои. Этот файл ваш: обновление материалов его не меняет. -->
 
@@ -38,8 +38,8 @@ python-start/
 ## Как запустить
 
 ```bash
-git clone https://github.com/<логин>/python-start.git
-cd python-start
+git clone https://github.com/<логин>/python-777.git
+cd python-777
 python homework/00-example/task_01.py      # macOS: python3
 ```
 
