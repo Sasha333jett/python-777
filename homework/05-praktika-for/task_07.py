@@ -34,4 +34,17 @@
 # Вывод:
 #   Холоднее всего: -10 (день 3)
 
-# Решение
+# Решениеdays = int(input())
+
+days = int(input())
+
+min_temp = int(input())
+coldest_day = 1
+
+for day in range(2, days + 1):
+    temp = int(input())
+    if temp < min_temp:
+        min_temp = temp
+        coldest_day = day
+
+print(f"Холоднее всего: {min_temp} (день {coldest_day})")
