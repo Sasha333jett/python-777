@@ -28,11 +28,11 @@
 # Решение
 n = int(input())
 
-answers = []
+queue = []
 for _ in range(n):
-    answers.append(input())
+    queue.append(input())
 
-removed = answers.pop()
+called = queue.pop(0)
 
-print(f"Убран: {removed}")
-print(answers)
+print(f"Вызван: {called}")
+print(queue)
