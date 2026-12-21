@@ -46,3 +46,11 @@
 #   [70]
 
 # Решение
+schedule = ["Математика", "Физика", "История"]
+extra_lesson = input()
+
+draft = schedule.copy()
+draft.append(extra_lesson)
+
+print(f"Основное: {schedule}")
+print(f"Черновик: {draft}")
